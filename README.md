@@ -74,7 +74,7 @@
 
 ## 💼 Experience
 
-**Java Backend Developer — Innover Infotech** · Remote · *Oct 2023 – Oct 2026*
+**Java Backend Developer — Innover Infotech** · Remote · *Oct 2023 – Present*
 - Built secure, scalable REST APIs with Spring Boot & Hibernate, integrated with an Angular frontend
 - Implemented a microservices architecture with Spring Cloud
 - Reduced API response time by 30% via SQL query tuning and caching
