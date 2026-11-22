@@ -18,7 +18,7 @@
 
 ## 🧑‍💻 About me
 
-- 💼 **Java Backend Developer** at **Innover Infotech** (Oct 2023 – Oct 2026), after an internship there (April 2023 – September 2023)
+- 💼 **Java Backend Developer** at **Innover Infotech** (Oct 2023 – Present), after an internship there (April 2023 – September 2023)
 - ⚡ Cut API response times by **30%** through SQL tuning and caching
 - 🚀 Builder of **[RecruitScrape](https://www.recruitscrape.com)** — a live recruiter SaaS
 - 📱 Creator of **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** — **5K+ downloads, 4.5★** on Google Play
