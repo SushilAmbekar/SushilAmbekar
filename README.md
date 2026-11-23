@@ -48,6 +48,26 @@
 
 ---
 
+## 💰 Full-stack project: Expense Tracker
+
+<p>
+  <a href="https://github.com/SushilAmbekar/expense-tracker-fullstack/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/SushilAmbekar/expense-tracker-fullstack/ci.yml?branch=main&label=CI&style=flat-square" alt="CI status" /></a>
+  <a href="https://sushilambekar.github.io/expense-tracker-fullstack/"><img src="https://img.shields.io/badge/live%20demo-online-2ea44f?style=flat-square" alt="Live demo" /></a>
+</p>
+
+**[Expense Tracker](https://github.com/SushilAmbekar/expense-tracker-fullstack)**: track expenses, set monthly budgets per category and see spending trends.
+
+- **Spring Boot 3.5 REST API** secured with **Spring Security and JWT**; every query is scoped to the signed-in user
+- **JPA / Hibernate on MySQL** with **Flyway** migrations, JPA Specifications for filters and aggregate queries for the dashboard
+- **Angular 20** dashboard with Chart.js: spending by category, 6-month trend, budget progress, CSV export
+- **36 backend tests** (MockMvc integration tests + Mockito), **Docker Compose** for MySQL + API + nginx, and a CI smoke test of the whole stack
+
+<a href="https://sushilambekar.github.io/expense-tracker-fullstack/"><img src="https://raw.githubusercontent.com/SushilAmbekar/expense-tracker-fullstack/main/docs/screenshots/dashboard.png" alt="Expense Tracker dashboard" width="720" /></a>
+
+👉 [Code](https://github.com/SushilAmbekar/expense-tracker-fullstack) · [Live demo](https://sushilambekar.github.io/expense-tracker-fullstack/)
+
+---
+
 ## 🌍 Open-source contributions
 
 | Project | Contribution | Status |
