@@ -1,10 +1,10 @@
 <h1 align="center">Hi, I'm Sushil Ambekar 👋</h1>
 
-<h3 align="center">Software Engineer · Java · Spring Boot · Microservices · Angular</h3>
+<h3 align="center">Java Full Stack Developer · Java Backend Engineer<br/>Java · Spring Boot · Microservices · Hibernate · MySQL · Docker · Kubernetes · Angular</h3>
 
 <p align="center">
-  3+ years building secure, scalable enterprise applications — and shipping my own products to real users.<br/>
-  📍 Pune, India
+  3+ years building and supporting secure, scalable web applications, from API design to deployment and production support. I also ship my own products to real users.<br/>
+  📍 Pune, India · Open to Java backend / full stack roles
 </p>
 
 <p align="center">
@@ -18,12 +18,44 @@
 
 ## 🧑‍💻 About me
 
-- 💼 **Java Backend Developer** at **Innover Infotech** (Oct 2023 – Present), after an internship there (April 2023 – September 2023)
-- ⚡ Cut API response times by **30%** through SQL tuning and caching
-- 🚀 Builder of **[RecruitScrape](https://www.recruitscrape.com)** — a live recruiter SaaS
-- 📱 Creator of **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** — **5K+ downloads, 4.5★** on Google Play
+- 💼 **Java Backend Developer** at **Innover Infotech** (Oct 2023 – Present), after an internship there (Apr 2023 – Sep 2023)
+- ⚡ Cut API response time by **30%** through SQL query tuning and caching
+- 🔧 Build and run Spring Boot microservices with Docker, Jenkins CI/CD and production support
+- 🌍 Contributing to open-source Java projects: **jdbi**, **Apache Wicket** and a **Jenkins** plugin
+- 🚀 Shipped 2 live products: **[RecruitScrape](https://www.recruitscrape.com)** (recruiter SaaS) and **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** (5K+ downloads on Google Play)
 - 🧠 200+ LeetCode problems solved
-- 🌱 Moved into software from a B.Sc. in Agriculture — learning fast is my favourite skill
+- 🌱 Moved into software from a B.Sc. in Agriculture; learning fast is my favourite skill
+
+---
+
+## ⭐ Featured backend project: MediSync
+
+<p>
+  <a href="https://github.com/SushilAmbekar/medisync-healthcare-app/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/SushilAmbekar/medisync-healthcare-app/ci.yml?branch=master&label=CI&style=flat-square" alt="CI status" /></a>
+  <a href="https://sushilambekar.github.io/medisync-healthcare-app/"><img src="https://img.shields.io/badge/live%20demo-online-2ea44f?style=flat-square" alt="Live demo" /></a>
+</p>
+
+**[MediSync](https://github.com/SushilAmbekar/medisync-healthcare-app)** is a healthcare appointment system built the way production services are built:
+
+- **3 Spring Boot microservices** (patient, doctor, appointment) with Spring Data JPA / Hibernate and MySQL, plus an **Angular** frontend
+- **Tested:** JUnit 5 and Mockito tests for controllers, services and repositories, run on an in-memory H2 database
+- **Containerised:** Dockerfiles and Docker Compose for the full stack
+- **Kubernetes:** Kustomize manifests with Actuator readiness and liveness probes and resource limits
+- **CI/CD:** GitHub Actions builds and tests every service, starts the stack with Docker Compose, deploys it to a Kubernetes (kind) cluster and runs the **Jenkins** pipeline on every push
+- **Live demo:** the Angular app is deployed to GitHub Pages and runs with sample data
+
+👉 [Code](https://github.com/SushilAmbekar/medisync-healthcare-app) · [Live demo](https://sushilambekar.github.io/medisync-healthcare-app/)
+
+---
+
+## 🌍 Open-source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| **[jdbi](https://github.com/jdbi/jdbi)**: Java SQL library | [Rename `TestingInitializers` so PMD checks test classes again](https://github.com/jdbi/jdbi/pull/3066) | <img src="https://img.shields.io/github/pulls/detail/state/jdbi/jdbi/3066?label=%233066&style=flat-square" alt="jdbi #3066 status" /> |
+| **[Apache Wicket](https://github.com/apache/wicket)**: Java web framework | [Separate the component id from the sequence in development mode markup ids](https://github.com/apache/wicket/pull/1988) | <img src="https://img.shields.io/github/pulls/detail/state/apache/wicket/1988?label=%231988&style=flat-square" alt="Wicket #1988 status" /> |
+| **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Give the Cancel Request confirmation an OK button that does not say Cancel](https://github.com/jenkinsci/batch-control-plugin/pull/161) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/161?label=%23161&style=flat-square" alt="batch-control #161 status" /> |
+| **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Caption the list pager's links Newer and Older](https://github.com/jenkinsci/batch-control-plugin/pull/162) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/162?label=%23162&style=flat-square" alt="batch-control #162 status" /> |
 
 ---
 
@@ -37,7 +69,7 @@
       <p>Evidence-backed candidate screening for recruitment agencies. One click checks a candidate profile against a job, requirement by requirement, quotes the line that proves each one, and produces a branded, client-ready submission PDF.</p>
       <ul>
         <li>Chrome extension that works on the profiles recruiters already open</li>
-        <li>Evidence, not opaque scores — humans make the hiring call</li>
+        <li>Evidence, not opaque scores: humans make the hiring call</li>
         <li>Agency branding, job management, team workspaces, subscriptions</li>
       </ul>
       <p>
@@ -52,7 +84,7 @@
     <td width="50%" valign="top">
       <h3>🙏 <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock">Hindu Prayer Lock</a></h3>
       <p><b>Android app</b> · <code>5K+ downloads</code> · <code>4.5★</code></p>
-      <p>Turns every phone unlock into a moment of prayer — a mantra, shloka, aarti or blessing before the home screen — to build a daily prayer habit and reduce mindless screen time.</p>
+      <p>Turns every phone unlock into a moment of prayer (a mantra, shloka, aarti or blessing before the home screen) to build a daily prayer habit and reduce mindless screen time.</p>
       <ul>
         <li>Mantra Lock, Bhagavad Gita shlokas, 108 daily japa challenge</li>
         <li>Offline aartis &amp; chalisas in 8+ Indian languages</li>
@@ -74,15 +106,17 @@
 
 ## 💼 Experience
 
-**Java Backend Developer — Innover Infotech** · Remote · *Oct 2023 – Present*
-- Built secure, scalable REST APIs with Spring Boot & Hibernate, integrated with an Angular frontend
-- Implemented a microservices architecture with Spring Cloud
-- Reduced API response time by 30% via SQL query tuning and caching
-- Ran apps in Docker on Linux; built Jenkins CI/CD pipelines for builds, deploys and quality checks
-- Production support & incident troubleshooting to meet SLAs; recognized as a high-commit contributor
+**Java Backend Developer, Innover Infotech** · Remote · *Oct 2023 – Present*
+- Designed and maintained **10+ RESTful APIs** with Spring Boot and Hibernate, integrated with an Angular frontend
+- Developed and maintained **3+ microservices** with Spring Cloud
+- Reduced API response time by **30%** through SQL query tuning and caching
+- Deployed containerized applications with Docker on Linux servers
+- Built **Jenkins CI/CD pipelines** for automated builds, code quality checks and bi-weekly production releases
+- Resolved **5+ production issues per month**, typically within a few hours, keeping SLAs
+- Worked in a remote Agile team of 6+ developers (JIRA, Confluence)
 
-**Software Engineer Intern — Innover Infotech** · Pune · *April 2023 – September 2023*
-- Java & Spring Boot development, unit testing, debugging, deployments and bug fixing
+**Software Engineer Intern, Innover Infotech** · Pune · *Apr 2023 – Sep 2023*
+- Java and Spring Boot development, unit testing, debugging, deployments and production bug fixes
 
 ---
 
@@ -92,8 +126,10 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/Hibernate%20%2F%20JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
 <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
 
 **Frontend & Mobile**<br/>
 <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
@@ -105,9 +141,10 @@
 **Cloud & DevOps**<br/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 
@@ -120,36 +157,35 @@
 
 ## 📂 More projects
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **Capital Pay** | Banking operations workflow — JWT auth, transactions, reporting, compliance controls | Spring Boot · Angular · JWT | — |
-| **[MediSync](https://github.com/SushilAmbekar/medisync-healthcare-app)** | Healthcare management — appointments, doctor search, patient records | Spring Boot · Angular · MySQL | [Demo video](https://drive.google.com/file/d/1nuL8WCh3NSw28heN2BCWUUQyShi9LT2G/view?usp=sharing) |
-| **[Expense Tracker](https://github.com/SushilAmbekar/expense-tracker-fullstack)** | Track, categorize and visualize expenses with analytics | Spring Boot · JWT · REST | [Code](https://github.com/SushilAmbekar/expense-tracker-fullstack) |
-| **[Curry Leaves](https://github.com/SushilAmbekar/curry-leaves-restaurant)** | Responsive restaurant website with animated UI | HTML · SCSS · JS | [Live](https://sushilambekar.github.io/curry-leaves-restaurant/) |
-| **[FooDiee](https://github.com/SushilAmbekar/FooDiee)** | Responsive food & recipes website | HTML · CSS · JS | [Live](https://sushilambekar.github.io/FooDiee/) |
-| **[Amazon Clone](https://github.com/SushilAmbekar/amazon-clone-by-sushil)** | E-commerce UI with filtering and cart | HTML · CSS · JS | [Code](https://github.com/SushilAmbekar/amazon-clone-by-sushil) |
+| Project | What it is | Stack |
+|---|---|---|
+| **Capital Pay** | Banking operations workflow: JWT authentication, transaction workflows, reporting and compliance controls | Spring Boot · Angular · JWT |
+| **[Portfolio](https://sushilambekar.github.io/Sushil_Ambekar.github.io/)** | My personal portfolio website | HTML · CSS · JS |
+
+<details>
+<summary>Early front-end projects</summary>
+
+| Project | What it is | Links |
+|---|---|---|
+| **[Curry Leaves](https://github.com/SushilAmbekar/curry-leaves-restaurant)** | Responsive restaurant website with animated UI | [Live](https://sushilambekar.github.io/curry-leaves-restaurant/) |
+| **[FooDiee](https://github.com/SushilAmbekar/FooDiee)** | Responsive food & recipes website | [Live](https://sushilambekar.github.io/FooDiee/) |
+| **[Amazon Clone](https://github.com/SushilAmbekar/amazon-clone-by-sushil)** | E-commerce UI with search, filtering and cart | [Code](https://github.com/SushilAmbekar/amazon-clone-by-sushil) |
+| **[Job Portal](https://github.com/SushilAmbekar/job-portal)** | Add, delete and browse job listings | [Code](https://github.com/SushilAmbekar/job-portal) |
+
+</details>
 
 ---
 
 ## 📜 Certifications
 
-- ✅ Software Engineering Virtual Experience — **JPMorgan Chase & Co.** (Forage), Jul 2025
-- ✅ Google Cloud Fundamentals: Core Infrastructure — **Google**, May 2025
-- ✅ AWS Cloud Practitioner Essentials — **Amazon Web Services**, May 2025
-- ✅ Java (Basic) & MySQL (Advanced) — **HackerRank**, Apr 2025
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SushilAmbekar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SushilAmbekar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165" />
-</p>
+- ✅ Software Engineering Virtual Experience: **JPMorgan Chase & Co.** (Forage), Jul 2025
+- ✅ Google Cloud Fundamentals: Core Infrastructure: **Google**, May 2025
+- ✅ AWS Cloud Practitioner Essentials: **Amazon Web Services**, May 2025
+- ✅ Java (Basic) & MySQL (Advanced): **HackerRank**, Apr 2025
 
 ---
 
 <p align="center">
-  <b>Open to conversations about Java / Spring Boot engineering roles and product collaborations.</b><br/>
-  📫 <a href="mailto:sushilambekar09@gmail.com">sushilambekar09@gmail.com</a> · 🌐 <a href="https://sushilambekar.github.io/Sushil_Ambekar.github.io/">Portfolio</a>
+  <b>Open to Java backend and full stack engineering roles.</b><br/>
+  📫 <a href="mailto:sushilambekar09@gmail.com">sushilambekar09@gmail.com</a> · 💼 <a href="https://www.linkedin.com/in/sushilambekarsa/">LinkedIn</a> · 🌐 <a href="https://sushilambekar.github.io/Sushil_Ambekar.github.io/">Portfolio</a>
 </p>
