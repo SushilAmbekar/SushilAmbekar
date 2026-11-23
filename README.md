@@ -68,6 +68,59 @@
 
 ---
 
+## 🔎 Live product: RecruitScrape
+
+<p>
+  <a href="https://www.recruitscrape.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fwww.recruitscrape.com&label=recruitscrape.com&up_message=live&style=flat-square" alt="Website status" /></a>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20%2F%20Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="PostgreSQL / Supabase" />
+  <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
+</p>
+
+**[RecruitScrape](https://www.recruitscrape.com)** is a recruiter SaaS I built and run: evidence-backed candidate screening for recruitment agencies.
+
+- **Chrome extension** (Manifest V3) checks the profile a recruiter already has open against a job, requirement by requirement, and quotes the line that proves each one
+- **REST API** with bearer-token auth; every query runs as the signed-in user with **PostgreSQL row-level security**
+- **Credits** change only through a transactional database function, so concurrent requests can't overspend
+- Branded, client-ready **PDF submissions**, job management, team workspaces and subscriptions
+
+<a href="https://www.recruitscrape.com"><img src="assets/recruitscrape-1.jpg" alt="RecruitScrape Chrome extension screening a candidate profile" width="720" /></a>
+
+<table>
+  <tr>
+    <td><img src="assets/recruitscrape-2.jpg" alt="Every requirement checked with the quote that proves it" width="356" /></td>
+    <td><img src="assets/recruitscrape-4.jpg" alt="Branded candidate submission and client portal" width="356" /></td>
+  </tr>
+</table>
+
+👉 [recruitscrape.com](https://www.recruitscrape.com)
+
+---
+
+## 🙏 Live product: Hindu Prayer Lock
+
+<p>
+  <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="https://img.shields.io/badge/Google%20Play-5K%2B%20downloads-414141?style=flat-square&logo=googleplay&logoColor=white" alt="5K+ downloads on Google Play" /></a>
+  <img src="https://img.shields.io/badge/rating-4.5%E2%98%85-f59e0b?style=flat-square" alt="Rated 4.5 stars" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+
+**[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** is an Android app on Google Play (**5K+ downloads, 4.5★**). It turns every phone unlock into a moment of prayer: a mantra, shloka, aarti or blessing before the home screen.
+
+- Mantra lock screen, Bhagavad Gita shlokas, daily sankalp and a 108 japa challenge with streaks and progress stats
+- Offline aartis and chalisas in **8+ Indian languages** (Room database)
+- **Firebase** backend with Firestore security rules and Cloud Functions; **Play Billing** subscriptions
+- Owned the full lifecycle: build, Play Store releases, subscriptions and production fixes
+
+<a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="assets/hindu-prayer-lock-screens.jpg" alt="Hindu Prayer Lock app screens: prayer lock screen, daily sankalp, home and mantra library" width="720" /></a>
+
+👉 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)
+
+---
+
 ## 🌍 Open-source contributions
 
 | Project | Contribution | Status |
@@ -76,51 +129,6 @@
 | **[Apache Wicket](https://github.com/apache/wicket)**: Java web framework | [Separate the component id from the sequence in development mode markup ids](https://github.com/apache/wicket/pull/1988) | <img src="https://img.shields.io/github/pulls/detail/state/apache/wicket/1988?label=%231988&style=flat-square" alt="Wicket #1988 status" /> |
 | **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Give the Cancel Request confirmation an OK button that does not say Cancel](https://github.com/jenkinsci/batch-control-plugin/pull/161) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/161?label=%23161&style=flat-square" alt="batch-control #161 status" /> |
 | **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Caption the list pager's links Newer and Older](https://github.com/jenkinsci/batch-control-plugin/pull/162) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/162?label=%23162&style=flat-square" alt="batch-control #162 status" /> |
-
----
-
-## 🚀 Live products
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔎 <a href="https://www.recruitscrape.com">RecruitScrape</a></h3>
-      <p><b>Recruiter productivity SaaS</b> · <code>Live</code></p>
-      <p>Evidence-backed candidate screening for recruitment agencies. One click checks a candidate profile against a job, requirement by requirement, quotes the line that proves each one, and produces a branded, client-ready submission PDF.</p>
-      <ul>
-        <li>Chrome extension that works on the profiles recruiters already open</li>
-        <li>Evidence, not opaque scores: humans make the hiring call</li>
-        <li>Agency branding, job management, team workspaces, subscriptions</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-      </p>
-      <p>👉 <a href="https://www.recruitscrape.com"><b>recruitscrape.com</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🙏 <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock">Hindu Prayer Lock</a></h3>
-      <p><b>Android app</b> · <code>5K+ downloads</code> · <code>4.5★</code></p>
-      <p>Turns every phone unlock into a moment of prayer (a mantra, shloka, aarti or blessing before the home screen) to build a daily prayer habit and reduce mindless screen time.</p>
-      <ul>
-        <li>Mantra Lock, Bhagavad Gita shlokas, 108 daily japa challenge</li>
-        <li>Offline aartis &amp; chalisas in 8+ Indian languages</li>
-        <li>Owned the full lifecycle: build, Play Store releases, subscriptions, production fixes</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white" />
-        <img src="https://img.shields.io/badge/Play%20Billing-414141?style=flat-square&logo=googleplay&logoColor=white" />
-      </p>
-      <p>👉 <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><b>Get it on Google Play</b></a></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
