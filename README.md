@@ -21,7 +21,7 @@
 - 💼 **Java Backend Developer** at **Innover Infotech** (Oct 2023 – Present), after an internship there (Apr 2023 – Sep 2023)
 - ⚡ Cut API response time by **30%** through SQL query tuning and caching
 - 🔧 Build and run Spring Boot microservices with Docker, Jenkins CI/CD and production support
-- 🌍 Contributing to open-source Java projects: **jdbi**, **Apache Wicket** and a **Jenkins** plugin
+- 🏆 Code merged into **[Apache Wicket](https://github.com/apache/wicket/pull/1988)**, the Apache Software Foundation's Java web framework; also contributing to **jdbi** and a **Jenkins** plugin
 - 🚀 Shipped 2 live products: **[RecruitScrape](https://www.recruitscrape.com)** (recruiter SaaS) and **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** (5K+ downloads on Google Play)
 - 🧠 200+ LeetCode problems solved
 - 🌱 Moved into software from a B.Sc. in Agriculture; learning fast is my favourite skill
@@ -125,8 +125,8 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| **[Apache Wicket](https://github.com/apache/wicket)**: Java web framework (Apache Software Foundation) | [Separate the component id from the sequence in development mode markup ids](https://github.com/apache/wicket/pull/1988), fixing duplicate markup ids reported in [#1951](https://github.com/apache/wicket/issues/1951) | <img src="https://img.shields.io/github/pulls/detail/state/apache/wicket/1988?label=%231988&style=flat-square" alt="Wicket #1988 status" /> |
 | **[jdbi](https://github.com/jdbi/jdbi)**: Java SQL library | [Rename `TestingInitializers` so PMD checks test classes again](https://github.com/jdbi/jdbi/pull/3066) | <img src="https://img.shields.io/github/pulls/detail/state/jdbi/jdbi/3066?label=%233066&style=flat-square" alt="jdbi #3066 status" /> |
-| **[Apache Wicket](https://github.com/apache/wicket)**: Java web framework | [Separate the component id from the sequence in development mode markup ids](https://github.com/apache/wicket/pull/1988) | <img src="https://img.shields.io/github/pulls/detail/state/apache/wicket/1988?label=%231988&style=flat-square" alt="Wicket #1988 status" /> |
 | **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Give the Cancel Request confirmation an OK button that does not say Cancel](https://github.com/jenkinsci/batch-control-plugin/pull/161) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/161?label=%23161&style=flat-square" alt="batch-control #161 status" /> |
 | **[Jenkins Batch Control plugin](https://github.com/jenkinsci/batch-control-plugin)** | [Caption the list pager's links Newer and Older](https://github.com/jenkinsci/batch-control-plugin/pull/162) | <img src="https://img.shields.io/github/pulls/detail/state/jenkinsci/batch-control-plugin/162?label=%23162&style=flat-square" alt="batch-control #162 status" /> |
 
