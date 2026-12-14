@@ -22,9 +22,85 @@
 - ⚡ Cut API response time by **30%** through SQL query tuning and caching
 - 🔧 Build and run Spring Boot microservices with Docker, Jenkins CI/CD and production support
 - 🏆 Code merged into **[Apache Wicket](https://github.com/apache/wicket/pull/1988)**, the Apache Software Foundation's Java web framework; also contributing to **jdbi** and a **Jenkins** plugin
-- 🚀 Shipped 2 live products: **[RecruitScrape](https://www.recruitscrape.com)** (recruiter SaaS) and **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** (5K+ downloads on Google Play)
+- 🚀 Shipped 3 live products: **[PDFConvertz](https://pdfconvertz.com)** (private, in-browser PDF tools in 19 languages), **[RecruitScrape](https://www.recruitscrape.com)** (recruiter SaaS) and **[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** (5K+ downloads on Google Play)
 - 🧠 200+ LeetCode problems solved
 - 🌱 Moved into software from a B.Sc. in Agriculture; learning fast is my favourite skill
+
+---
+
+## 📄 Live product: PDFConvertz
+
+<p>
+  <a href="https://pdfconvertz.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpdfconvertz.com&label=pdfconvertz.com&up_message=live&style=flat-square" alt="Website status" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers%20%2B%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers and D1" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
+</p>
+
+**[PDFConvertz](https://pdfconvertz.com)** is a PDF tools site I built and run: **59 tools** to merge, split, compress, convert, sign, OCR and edit PDFs, and everything runs **in the browser**, so files never leave the user's device.
+
+- **Private by design:** pdf-lib, pdf.js, tesseract.js OCR and WebAssembly (HEIC) do the work on the device; nothing is uploaded
+- **19 languages, 1,805 static pages** with hreflang and structured data, including right-to-left Arabic and Urdu
+- **Cloudflare Worker + D1** back end: passwordless email-code sign-in, usage limits, subscriptions through Dodo Payments with verified webhooks
+- **Made for India:** GST invoices, Aadhaar masking, UPSC / IBPS / NEET exam photo sizes, Hindi OCR
+- **383 automated tests** (Vitest; API tests on a real D1 database in Miniflare)
+
+<a href="https://pdfconvertz.com"><img src="assets/pdfconvertz-home.png" alt="PDFConvertz home page" width="720" /></a>
+
+👉 [pdfconvertz.com](https://pdfconvertz.com) · [About the project](https://github.com/SushilAmbekar/pdfconvertz)
+
+---
+
+## 🔎 Live product: RecruitScrape
+
+<p>
+  <a href="https://www.recruitscrape.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fwww.recruitscrape.com&label=recruitscrape.com&up_message=live&style=flat-square" alt="Website status" /></a>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20%2F%20Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="PostgreSQL / Supabase" />
+  <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
+</p>
+
+**[RecruitScrape](https://www.recruitscrape.com)** is a recruiter SaaS I built and run: evidence-backed candidate screening for recruitment agencies.
+
+- **Chrome extension** (Manifest V3) checks the profile a recruiter already has open against a job, requirement by requirement, and quotes the line that proves each one
+- **REST API** with bearer-token auth; every query runs as the signed-in user with **PostgreSQL row-level security**
+- **Credits** change only through a transactional database function, so concurrent requests can't overspend
+- Branded, client-ready **PDF submissions**, job management, team workspaces and subscriptions
+
+<a href="https://www.recruitscrape.com"><img src="assets/recruitscrape-1.jpg" alt="RecruitScrape Chrome extension screening a candidate profile" width="720" /></a>
+
+<table>
+  <tr>
+    <td><img src="assets/recruitscrape-2.jpg" alt="Every requirement checked with the quote that proves it" width="356" /></td>
+    <td><img src="assets/recruitscrape-4.jpg" alt="Branded candidate submission and client portal" width="356" /></td>
+  </tr>
+</table>
+
+👉 [recruitscrape.com](https://www.recruitscrape.com) · [About the project](https://github.com/SushilAmbekar/recruitscrape-saas)
+
+---
+
+## 🙏 Live product: Hindu Prayer Lock
+
+<p>
+  <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="https://img.shields.io/badge/Google%20Play-5K%2B%20downloads-414141?style=flat-square&logo=googleplay&logoColor=white" alt="5K+ downloads on Google Play" /></a>
+  <img src="https://img.shields.io/badge/rating-4.5%E2%98%85-f59e0b?style=flat-square" alt="Rated 4.5 stars" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+
+**[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** is an Android app on Google Play (**5K+ downloads, 4.5★**). It turns every phone unlock into a moment of prayer: a mantra, shloka, aarti or blessing before the home screen.
+
+- Mantra lock screen, Bhagavad Gita shlokas, daily sankalp and a 108 japa challenge with streaks and progress stats
+- Offline aartis and chalisas in **8+ Indian languages** (Room database)
+- **Firebase** backend with Firestore security rules and Cloud Functions; **Play Billing** subscriptions
+- Owned the full lifecycle: build, Play Store releases, subscriptions and production fixes
+
+<a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="assets/hindu-prayer-lock-screens.jpg" alt="Hindu Prayer Lock app screens: prayer lock screen, daily sankalp, home and mantra library" width="720" /></a>
+
+👉 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.hinduprayer.lock) · [About the project](https://github.com/SushilAmbekar/hindu-prayer-lock)
 
 ---
 
@@ -65,59 +141,6 @@
 <a href="https://sushilambekar.github.io/expense-tracker-fullstack/"><img src="https://raw.githubusercontent.com/SushilAmbekar/expense-tracker-fullstack/main/docs/screenshots/dashboard.png" alt="Expense Tracker dashboard" width="720" /></a>
 
 👉 [Code](https://github.com/SushilAmbekar/expense-tracker-fullstack) · [Live demo](https://sushilambekar.github.io/expense-tracker-fullstack/)
-
----
-
-## 🔎 Live product: RecruitScrape
-
-<p>
-  <a href="https://www.recruitscrape.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fwww.recruitscrape.com&label=recruitscrape.com&up_message=live&style=flat-square" alt="Website status" /></a>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL%20%2F%20Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="PostgreSQL / Supabase" />
-  <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
-</p>
-
-**[RecruitScrape](https://www.recruitscrape.com)** is a recruiter SaaS I built and run: evidence-backed candidate screening for recruitment agencies.
-
-- **Chrome extension** (Manifest V3) checks the profile a recruiter already has open against a job, requirement by requirement, and quotes the line that proves each one
-- **REST API** with bearer-token auth; every query runs as the signed-in user with **PostgreSQL row-level security**
-- **Credits** change only through a transactional database function, so concurrent requests can't overspend
-- Branded, client-ready **PDF submissions**, job management, team workspaces and subscriptions
-
-<a href="https://www.recruitscrape.com"><img src="assets/recruitscrape-1.jpg" alt="RecruitScrape Chrome extension screening a candidate profile" width="720" /></a>
-
-<table>
-  <tr>
-    <td><img src="assets/recruitscrape-2.jpg" alt="Every requirement checked with the quote that proves it" width="356" /></td>
-    <td><img src="assets/recruitscrape-4.jpg" alt="Branded candidate submission and client portal" width="356" /></td>
-  </tr>
-</table>
-
-👉 [recruitscrape.com](https://www.recruitscrape.com)
-
----
-
-## 🙏 Live product: Hindu Prayer Lock
-
-<p>
-  <a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="https://img.shields.io/badge/Google%20Play-5K%2B%20downloads-414141?style=flat-square&logo=googleplay&logoColor=white" alt="5K+ downloads on Google Play" /></a>
-  <img src="https://img.shields.io/badge/rating-4.5%E2%98%85-f59e0b?style=flat-square" alt="Rated 4.5 stars" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-</p>
-
-**[Hindu Prayer Lock](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)** is an Android app on Google Play (**5K+ downloads, 4.5★**). It turns every phone unlock into a moment of prayer: a mantra, shloka, aarti or blessing before the home screen.
-
-- Mantra lock screen, Bhagavad Gita shlokas, daily sankalp and a 108 japa challenge with streaks and progress stats
-- Offline aartis and chalisas in **8+ Indian languages** (Room database)
-- **Firebase** backend with Firestore security rules and Cloud Functions; **Play Billing** subscriptions
-- Owned the full lifecycle: build, Play Store releases, subscriptions and production fixes
-
-<a href="https://play.google.com/store/apps/details?id=com.hinduprayer.lock"><img src="assets/hindu-prayer-lock-screens.jpg" alt="Hindu Prayer Lock app screens: prayer lock screen, daily sankalp, home and mantra library" width="720" /></a>
-
-👉 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.hinduprayer.lock)
 
 ---
 
